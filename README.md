@@ -53,21 +53,53 @@ Projeto individual desenvolvido para a disciplina **BCC201 – Introdução à P
 
 ### ⚡ Sistema de Previsão de Consumo Energético
 
-Projeto desenvolvido em **Java**, utilizando regressão linear para análise da relação entre temperatura e consumo de energia.
+Projeto desenvolvido em **Java** em grupo, utilizando regressão linear para análise da relação entre temperatura e consumo de energia.
 
-[🔗 Ver projeto](#)
+[🔗 Ver projeto](https://github.com/rapogabriel/poo-tp2)
 
 ### λ Analisador de Frequência de Texto
 
 Projeto desenvolvido em **Haskell** para análise de frequência de palavras em textos.
 
-[🔗 Ver projeto](#)
+[🔗 Ver projeto](https://github.com/UFOP-BCC222/28-trabalho-final-agsturn)
 
 ### 📚 Projetos acadêmicos
 
-Outros trabalhos desenvolvidos ao longo da graduação, incluindo projetos de **Programação Orientada a Objetos, Estruturas de Dados e desenvolvimento de aplicações**.
+Outros trabalhos desenvolvidos ao longo da graduação, incluindo projetos de **Programação Orientada a Objetos, Estruturas de Dados I e II**.
 
-[🔗 Ver projetos](#)
+<details> <summary>✨ Ver projetos</summary>
+
+📦 Estruturas de Dados I — TP II
+
+Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
+
+[🔗 Ver repositório](https://github.com/marcusleandroo/tp2_ed1)
+
+📦 Estruturas de Dados I — TP III
+
+Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
+
+[🔗 Ver repositório](https://github.com/marcusleandroo/tp3_ed1)
+
+🌳 Estruturas de Dados II — TP I
+
+Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
+
+[🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-1)
+
+🌳 Estruturas de Dados II — TP II
+
+Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
+
+[🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-2)
+
+☕ Programação Orientada a Objetos — TP I
+
+Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
+
+[🔗 Ver repositório](https://github.com/rapogabriel/poo-tp1)
+
+</details>
 
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
