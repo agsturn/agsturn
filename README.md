@@ -1,12 +1,12 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&duration=3000\&pause=1000\&color=6C63FF\&center=true\&vCenter=true\&width=700\&lines=Ol%C3%A1%2C+sou+Ana+Gabriela+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%92%BB;Desenvolvedora+em+forma%C3%A7%C3%A3o+%F0%9F%9A%80;Apaixonada+por+interfaces+e+experi%C3%AAncia+do+usu%C3%A1rio+%F0%9F%8E%A8)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=30&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+sou+Ana+Gabriela+%F0%9F%91%8B" alt="Olá, sou Ana Gabriela"/>
 
 ### 💻 Estudante de Ciência da Computação · 🎨 Interfaces · 🚀 Computação
 
-</div>
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
----
+</div>
 
 ## 👩‍💻 Sobre mim
 
@@ -16,63 +16,92 @@ Tenho interesse em explorar o universo da computação, independentemente da ár
 
 Estou sempre buscando aprender coisas novas, experimentar diferentes tecnologias e descobrir novas possibilidades dentro da computação.
 
----
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 ## 🛠️ Tecnologias
 
 ### 💻 Linguagens
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-C084FC?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-F9A8D4?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-A78BFA?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Haskell-C4B5FD?style=for-the-badge&logo=haskell&logoColor=white"/>
 </p>
 
 ### 🔧 Ferramentas
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-C084FC?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-F9A8D4?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gradle-A78BFA?style=for-the-badge&logo=gradle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows-C4B5FD?style=for-the-badge&logo=windows&logoColor=white"/>
 </p>
 
 **📚 Conhecimentos desenvolvidos principalmente durante a graduação:**
 Programação Orientada a Objetos · Estruturas de Dados · Desenvolvimento de aplicações
 
----
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 ## 🚀 Projetos em destaque
 
+### 🎮 Jogo 2048
+
+Projeto individual desenvolvido para a disciplina **BCC201 – Introdução à Programação**, no período de 2025.1.
+
+[🔗 Ver projeto](https://github.com/agsturn/TP_BCC201)
+
+### ⚡ Sistema de Previsão de Consumo Energético
+
+Projeto desenvolvido em **Java**, utilizando regressão linear para análise da relação entre temperatura e consumo de energia.
+
+[🔗 Ver projeto](#)
+
+### λ Analisador de Frequência de Texto
+
+Projeto desenvolvido em **Haskell** para análise de frequência de palavras em textos.
+
+[🔗 Ver projeto](#)
+
+### 📚 Projetos acadêmicos
+
+Outros trabalhos desenvolvidos ao longo da graduação, incluindo projetos de **Programação Orientada a Objetos, Estruturas de Dados e desenvolvimento de aplicações**.
+
+[🔗 Ver projetos](#)
+
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
+
+## 🎨 Portfólio
+
 *Em breve...*
 
----
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 ## 📊 GitHub
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=agsturn&show_icons=true&theme=transparent&hide_border=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=agsturn&show_icons=true&theme=transparent&hide_border=true&title_color=C084FC&icon_color=F9A8D4&text_color=9CA3AF"/>
 
 </div>
 
----
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 ## 📫 Onde me encontrar
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-agsturn-181717?style=for-the-badge\&logo=github)](https://github.com/agsturn)
+[![Email](https://img.shields.io/badge/Email-gabrielaana36473%40gmail.com-C084FC?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:gabrielaana36473@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Gabriela-0A66C2?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/anagabrielaglopes/)
+[![GitHub](https://img.shields.io/badge/GitHub-agsturn-F9A8D4?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/agsturn)
 
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-005CA9?style=for-the-badge)](https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=6EDC6272602295000F396EA7FCC18FB5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Gabriela-A78BFA?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/anagabrielaglopes/)
+
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-C4B5FD?style=for-the-badge\&logoColor=white)](https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=6EDC6272602295000F396EA7FCC18FB5)
 
 </div>
 
----
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 <div align="center">
 
