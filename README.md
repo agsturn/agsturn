@@ -115,6 +115,8 @@ Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a O
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api?username=agsturn&show_icons=true&theme=transparent&hide_border=true&title_color=C084FC&icon_color=F9A8D4&text_color=9CA3AF"/>
 
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agsturn&layout=compact&theme=transparent&hide_border=true&title_color=C084FC&text_color=9CA3AF"/>
+
 </div>
 
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
