@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=30&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+sou+Ana+Gabriela+%F0%9F%91%8B" alt="Olá, sou Ana Gabriela"/>
 
-### 💻 Estudante de Ciência da Computação · 🎨 Interfaces · 🚀 Computação
+### 💻 Ciência da Computação · 📚 IA na Educação · 🎨 Produto e UX
 
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
@@ -10,11 +10,11 @@
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante do **4º período de Ciência da Computação** e formada no curso técnico em **Automação Industrial pelo IFMG – Campus Ouro Preto**.
+Sou estudante do **5º período de Ciência da Computação na UFOP** e formada no curso técnico em **Automação Industrial pelo IFMG – Campus Ouro Preto**.
 
-Tenho interesse em explorar o universo da computação, independentemente da área. Gosto especialmente da parte **visual e criativa do desenvolvimento**, como criar interfaces, pensar na experiência do usuário e transformar ideias em soluções funcionais e agradáveis de utilizar.
+Quero criar tecnologia que ajude as pessoas a **aprender**, juntando programação, design e inteligência artificial. Gosto especialmente de criar interfaces, pensar na experiência de quem usa e transformar ideias em soluções funcionais e agradáveis.
 
-Estou sempre buscando aprender coisas novas, experimentar diferentes tecnologias e descobrir novas possibilidades dentro da computação.
+Também tenho interesse em **IA em borda** e estou explorando essa direção por meio de estudos e projetos.
 
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
@@ -67,33 +67,34 @@ Projeto desenvolvido em **Haskell** para análise de frequência de palavras em 
 
 Outros trabalhos desenvolvidos ao longo da graduação, incluindo projetos de **Programação Orientada a Objetos, Estruturas de Dados I e II**.
 
-<details> <summary>✨ Ver projetos</summary>
+<details>
+<summary>✨ Ver projetos</summary>
 
-📦 Estruturas de Dados I — TP II
+📦 **Estruturas de Dados I — TP II**
 
 Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
 
 [🔗 Ver repositório](https://github.com/marcusleandroo/tp2_ed1)
 
-📦 Estruturas de Dados I — TP III
+📦 **Estruturas de Dados I — TP III**
 
 Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
 
 [🔗 Ver repositório](https://github.com/marcusleandroo/tp3_ed1)
 
-🌳 Estruturas de Dados II — TP I
+🌳 **Estruturas de Dados II — TP I**
 
 Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
 
 [🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-1)
 
-🌳 Estruturas de Dados II — TP II
+🌳 **Estruturas de Dados II — TP II**
 
 Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
 
 [🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-2)
 
-☕ Programação Orientada a Objetos — TP I
+☕ **Programação Orientada a Objetos — TP I**
 
 Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
 
@@ -105,7 +106,7 @@ Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a O
 
 ## 🎨 Portfólio
 
-*Em breve...*
+🛠️ Em construção: meu site pessoal, com demonstrações de projetos em Python.
 
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
@@ -125,13 +126,13 @@ Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a O
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-gabrielaana36473%40gmail.com-C084FC?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:gabrielaana36473@gmail.com)
+[![Email](https://img.shields.io/badge/Email-gabrielaana36473%40gmail.com-C084FC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielaana36473@gmail.com)
 
-[![GitHub](https://img.shields.io/badge/GitHub-agsturn-F9A8D4?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/agsturn)
+[![GitHub](https://img.shields.io/badge/GitHub-agsturn-F9A8D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agsturn)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Gabriela-A78BFA?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/anagabrielaglopes/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Gabriela-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anagabrielaglopes/)
 
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-C4B5FD?style=for-the-badge\&logoColor=white)](https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=6EDC6272602295000F396EA7FCC18FB5)
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-C4B5FD?style=for-the-badge&logoColor=white)](http://lattes.cnpq.br/8748836611922979)
 
 </div>
 
