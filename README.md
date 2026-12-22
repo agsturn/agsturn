@@ -34,6 +34,7 @@ Também tenho interesse em **IA em borda** e estou explorando essa direção por
 <p>
   <img src="https://img.shields.io/badge/Git-C084FC?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-F9A8D4?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab-C4B5FD?style=for-the-badge&logo=gitlab&logoColor=white"/>
   <img src="https://img.shields.io/badge/Gradle-A78BFA?style=for-the-badge&logo=gradle&logoColor=white"/>
   <img src="https://img.shields.io/badge/Windows-C4B5FD?style=for-the-badge&logo=windows&logoColor=white"/>
 </p>
@@ -44,6 +45,12 @@ Programação Orientada a Objetos · Estruturas de Dados · Desenvolvimento de a
 ♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 ## 🚀 Projetos em destaque
+
+### 🔧 Mecânica360
+
+Projeto em grupo da disciplina **BCC322 – Engenharia de Software I**.
+
+[🔗 Ver projeto](https://gitlab.com/ufop-software-engineering/mecanica360)
 
 ### 🎮 Jogo 2048
 
@@ -72,31 +79,21 @@ Outros trabalhos desenvolvidos ao longo da graduação, incluindo projetos de **
 
 📦 **Estruturas de Dados I — TP II**
 
-Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
-
 [🔗 Ver repositório](https://github.com/marcusleandroo/tp2_ed1)
 
 📦 **Estruturas de Dados I — TP III**
-
-Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados I.
 
 [🔗 Ver repositório](https://github.com/marcusleandroo/tp3_ed1)
 
 🌳 **Estruturas de Dados II — TP I**
 
-Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
-
 [🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-1)
 
 🌳 **Estruturas de Dados II — TP II**
 
-Projeto acadêmico desenvolvido para a disciplina de Estruturas de Dados II.
-
 [🔗 Ver repositório](https://github.com/rapogabriel/Ed2-tp-2)
 
 ☕ **Programação Orientada a Objetos — TP I**
-
-Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
 
 [🔗 Ver repositório](https://github.com/rapogabriel/poo-tp1)
 
@@ -129,6 +126,8 @@ Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a O
 [![Email](https://img.shields.io/badge/Email-gabrielaana36473%40gmail.com-C084FC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielaana36473@gmail.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-agsturn-F9A8D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agsturn)
+
+[![GitLab](https://img.shields.io/badge/GitLab-agsturn__-C4B5FD?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/agsturn_)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Gabriela-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anagabrielaglopes/)
 
